@@ -6,20 +6,25 @@
 
 ## AI-Powered Predictive Vehicle Intelligence System
 
-DriveGuard AI is an intelligent system that detects potential vehicle failures before breakdowns occur using machine learning, telemetry analysis, and real-time diagnostics.
-
-### 🎯 Problem Solved
-- 70% of vehicle breakdowns are preventable with predictive maintenance
-- Drivers often ignore warning signs or lack technical knowledge
-- Fleet managers need real-time monitoring across multiple vehicles
+DriveGuard AI detects potential vehicle failures BEFORE breakdowns occur using Machine Learning and real-time diagnostics.
 
 ### ✨ Features
 
 - **Real-time Monitoring** - Live sensor data visualization
-- **AI Predictions** - 96%+ accuracy using ensemble models
-- **Anomaly Detection** - Identifies unusual patterns immediately
-- **Smart Recommendations** - Actionable maintenance suggestions
-- **Interactive Dashboard** - Beautiful, responsive UI
-- **Fleet Management** - Monitor multiple vehicles
+- **96%+ Accuracy** - Ensemble ML models (Random Forest + XGBoost)
+- **Smart Alerts** - Priority-based warning system
+- **AI Diagnostics** - Actionable maintenance recommendations
+- **Beautiful Dashboard** - Interactive web interface
 
-### 🏗️ Architecture
+### 🚀 Quick Start
+
+```bash
+# Clone the repository
+git clone https://github.com/VinayTodkar/DriveGuard-AI.git
+cd DriveGuard-AI
+
+# Install dependencies
+pip install -r requirements.txt
+
+# Run the app
+streamlit run app.py
